@@ -1,0 +1,538 @@
+{
+  "random_state": 42,
+  "selection_metric": "val_macro_f1",
+  "selected_model": "calibrated_linear_svc_reason",
+  "train_negative_rows": 6355,
+  "val_negative_rows": 1362,
+  "merged_classes": [
+    "Bad Flight",
+    "Baggage Issues",
+    "Cancelled Flight",
+    "Customer Service & Lines",
+    "Flight Attendant Complaints",
+    "Flight Booking Problems",
+    "Late Flight",
+    "Unspecified / Can't Tell"
+  ],
+  "merge_map": {
+    "Customer Service Issue": "Customer Service & Lines",
+    "longlines": "Customer Service & Lines",
+    "Lost Luggage": "Baggage Issues",
+    "Damaged Luggage": "Baggage Issues",
+    "Late Flight": "Late Flight",
+    "Cancelled Flight": "Cancelled Flight",
+    "Flight Booking Problems": "Flight Booking Problems",
+    "Bad Flight": "Bad Flight",
+    "Flight Attendant Complaints": "Flight Attendant Complaints",
+    "Can't Tell": "Unspecified / Can't Tell"
+  },
+  "team_routing_map": {
+    "Customer Service & Lines": "Customer Support",
+    "Late Flight": "Flight Operations",
+    "Cancelled Flight": "Rebooking & Disruptions",
+    "Baggage Issues": "Baggage Claims",
+    "Flight Booking Problems": "Reservations & Billing",
+    "Bad Flight": "In-Flight Quality",
+    "Flight Attendant Complaints": "Cabin Crew Relations",
+    "Unspecified / Can't Tell": "General Triage"
+  },
+  "train_class_counts": {
+    "Customer Service & Lines": 2149,
+    "Late Flight": 1120,
+    "Unspecified / Can't Tell": 842,
+    "Cancelled Flight": 589,
+    "Baggage Issues": 579,
+    "Bad Flight": 399,
+    "Flight Booking Problems": 371,
+    "Flight Attendant Complaints": 306
+  },
+  "val_class_counts": {
+    "Customer Service & Lines": 472,
+    "Late Flight": 262,
+    "Unspecified / Can't Tell": 164,
+    "Cancelled Flight": 113,
+    "Baggage Issues": 96,
+    "Bad Flight": 91,
+    "Flight Attendant Complaints": 88,
+    "Flight Booking Problems": 76
+  },
+  "candidates": {
+    "lr_reason_default": {
+      "val_accuracy": 0.6211,
+      "val_macro_f1": 0.5238,
+      "classification_report": {
+        "Bad Flight": {
+          "precision": 0.6046511627906976,
+          "recall": 0.2857142857142857,
+          "f1-score": 0.3880597014925373,
+          "support": 91.0
+        },
+        "Baggage Issues": {
+          "precision": 0.7411764705882353,
+          "recall": 0.65625,
+          "f1-score": 0.6961325966850829,
+          "support": 96.0
+        },
+        "Cancelled Flight": {
+          "precision": 0.780952380952381,
+          "recall": 0.7256637168141593,
+          "f1-score": 0.7522935779816514,
+          "support": 113.0
+        },
+        "Customer Service & Lines": {
+          "precision": 0.5834564254062038,
+          "recall": 0.836864406779661,
+          "f1-score": 0.6875543951261966,
+          "support": 472.0
+        },
+        "Flight Attendant Complaints": {
+          "precision": 0.6521739130434783,
+          "recall": 0.17045454545454544,
+          "f1-score": 0.2702702702702703,
+          "support": 88.0
+        },
+        "Flight Booking Problems": {
+          "precision": 0.5714285714285714,
+          "recall": 0.21052631578947367,
+          "f1-score": 0.3076923076923077,
+          "support": 76.0
+        },
+        "Late Flight": {
+          "precision": 0.6827586206896552,
+          "recall": 0.7557251908396947,
+          "f1-score": 0.717391304347826,
+          "support": 262.0
+        },
+        "Unspecified / Can't Tell": {
+          "precision": 0.4594594594594595,
+          "recall": 0.31097560975609756,
+          "f1-score": 0.3709090909090909,
+          "support": 164.0
+        },
+        "accuracy": 0.6211453744493393,
+        "macro avg": {
+          "precision": 0.6345071255448352,
+          "recall": 0.49402175889348965,
+          "f1-score": 0.5237879055631204,
+          "support": 1362.0
+        },
+        "weighted avg": {
+          "precision": 0.6203151502042656,
+          "recall": 0.6211453744493393,
+          "f1-score": 0.5929743191965497,
+          "support": 1362.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "Bad Flight",
+        "Baggage Issues",
+        "Cancelled Flight",
+        "Customer Service & Lines",
+        "Flight Attendant Complaints",
+        "Flight Booking Problems",
+        "Late Flight",
+        "Unspecified / Can't Tell"
+      ],
+      "confusion_matrix": [
+        [
+          26,
+          1,
+          0,
+          31,
+          4,
+          0,
+          17,
+          12
+        ],
+        [
+          0,
+          63,
+          2,
+          20,
+          0,
+          0,
+          7,
+          4
+        ],
+        [
+          0,
+          1,
+          82,
+          16,
+          0,
+          1,
+          9,
+          4
+        ],
+        [
+          3,
+          7,
+          8,
+          395,
+          3,
+          8,
+          24,
+          24
+        ],
+        [
+          7,
+          4,
+          1,
+          45,
+          15,
+          0,
+          11,
+          5
+        ],
+        [
+          0,
+          1,
+          5,
+          43,
+          0,
+          16,
+          6,
+          5
+        ],
+        [
+          1,
+          6,
+          3,
+          45,
+          1,
+          2,
+          198,
+          6
+        ],
+        [
+          6,
+          2,
+          4,
+          82,
+          0,
+          1,
+          18,
+          51
+        ]
+      ]
+    },
+    "lr_reason_balanced": {
+      "val_accuracy": 0.6013,
+      "val_macro_f1": 0.5645,
+      "classification_report": {
+        "Bad Flight": {
+          "precision": 0.411214953271028,
+          "recall": 0.4835164835164835,
+          "f1-score": 0.4444444444444444,
+          "support": 91.0
+        },
+        "Baggage Issues": {
+          "precision": 0.6495726495726496,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.7136150234741784,
+          "support": 96.0
+        },
+        "Cancelled Flight": {
+          "precision": 0.7222222222222222,
+          "recall": 0.8053097345132744,
+          "f1-score": 0.7615062761506276,
+          "support": 113.0
+        },
+        "Customer Service & Lines": {
+          "precision": 0.7584269662921348,
+          "recall": 0.5720338983050848,
+          "f1-score": 0.6521739130434783,
+          "support": 472.0
+        },
+        "Flight Attendant Complaints": {
+          "precision": 0.35555555555555557,
+          "recall": 0.36363636363636365,
+          "f1-score": 0.3595505617977528,
+          "support": 88.0
+        },
+        "Flight Booking Problems": {
+          "precision": 0.39361702127659576,
+          "recall": 0.4868421052631579,
+          "f1-score": 0.43529411764705883,
+          "support": 76.0
+        },
+        "Late Flight": {
+          "precision": 0.6937269372693727,
+          "recall": 0.7175572519083969,
+          "f1-score": 0.7054409005628518,
+          "support": 262.0
+        },
+        "Unspecified / Can't Tell": {
+          "precision": 0.40298507462686567,
+          "recall": 0.49390243902439024,
+          "f1-score": 0.4438356164383562,
+          "support": 164.0
+        },
+        "accuracy": 0.6013215859030837,
+        "macro avg": {
+          "precision": 0.5484151725108031,
+          "recall": 0.5893081178542272,
+          "f1-score": 0.5644826066948435,
+          "support": 1362.0
+        },
+        "weighted avg": {
+          "precision": 0.6229206803354834,
+          "recall": 0.6013215859030837,
+          "f1-score": 0.6058481220868168,
+          "support": 1362.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "Bad Flight",
+        "Baggage Issues",
+        "Cancelled Flight",
+        "Customer Service & Lines",
+        "Flight Attendant Complaints",
+        "Flight Booking Problems",
+        "Late Flight",
+        "Unspecified / Can't Tell"
+      ],
+      "confusion_matrix": [
+        [
+          44,
+          2,
+          0,
+          10,
+          6,
+          4,
+          11,
+          14
+        ],
+        [
+          2,
+          76,
+          2,
+          3,
+          0,
+          0,
+          7,
+          6
+        ],
+        [
+          3,
+          1,
+          91,
+          0,
+          1,
+          4,
+          7,
+          6
+        ],
+        [
+          12,
+          17,
+          17,
+          270,
+          31,
+          33,
+          27,
+          65
+        ],
+        [
+          15,
+          4,
+          1,
+          18,
+          32,
+          0,
+          10,
+          8
+        ],
+        [
+          1,
+          1,
+          7,
+          14,
+          1,
+          37,
+          6,
+          9
+        ],
+        [
+          13,
+          11,
+          4,
+          19,
+          11,
+          4,
+          188,
+          12
+        ],
+        [
+          17,
+          5,
+          4,
+          22,
+          8,
+          12,
+          15,
+          81
+        ]
+      ]
+    },
+    "calibrated_linear_svc_reason": {
+      "val_accuracy": 0.6424,
+      "val_macro_f1": 0.5754,
+      "classification_report": {
+        "Bad Flight": {
+          "precision": 0.5797101449275363,
+          "recall": 0.43956043956043955,
+          "f1-score": 0.5,
+          "support": 91.0
+        },
+        "Baggage Issues": {
+          "precision": 0.6915887850467289,
+          "recall": 0.7708333333333334,
+          "f1-score": 0.729064039408867,
+          "support": 96.0
+        },
+        "Cancelled Flight": {
+          "precision": 0.7636363636363637,
+          "recall": 0.7433628318584071,
+          "f1-score": 0.7533632286995515,
+          "support": 113.0
+        },
+        "Customer Service & Lines": {
+          "precision": 0.6309523809523809,
+          "recall": 0.7860169491525424,
+          "f1-score": 0.7,
+          "support": 472.0
+        },
+        "Flight Attendant Complaints": {
+          "precision": 0.5714285714285714,
+          "recall": 0.2727272727272727,
+          "f1-score": 0.36923076923076925,
+          "support": 88.0
+        },
+        "Flight Booking Problems": {
+          "precision": 0.5208333333333334,
+          "recall": 0.32894736842105265,
+          "f1-score": 0.4032258064516129,
+          "support": 76.0
+        },
+        "Late Flight": {
+          "precision": 0.72,
+          "recall": 0.7557251908396947,
+          "f1-score": 0.7374301675977654,
+          "support": 262.0
+        },
+        "Unspecified / Can't Tell": {
+          "precision": 0.4796747967479675,
+          "recall": 0.3597560975609756,
+          "f1-score": 0.41114982578397213,
+          "support": 164.0
+        },
+        "accuracy": 0.6424375917767988,
+        "macro avg": {
+          "precision": 0.6197280470091102,
+          "recall": 0.5571161854317148,
+          "f1-score": 0.5754329796465674,
+          "support": 1362.0
+        },
+        "weighted avg": {
+          "precision": 0.6317344300580315,
+          "recall": 0.6424375917767988,
+          "f1-score": 0.627601275292303,
+          "support": 1362.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "Bad Flight",
+        "Baggage Issues",
+        "Cancelled Flight",
+        "Customer Service & Lines",
+        "Flight Attendant Complaints",
+        "Flight Booking Problems",
+        "Late Flight",
+        "Unspecified / Can't Tell"
+      ],
+      "confusion_matrix": [
+        [
+          40,
+          2,
+          0,
+          22,
+          3,
+          2,
+          12,
+          10
+        ],
+        [
+          0,
+          74,
+          0,
+          13,
+          0,
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          84,
+          13,
+          0,
+          3,
+          6,
+          5
+        ],
+        [
+          6,
+          11,
+          12,
+          371,
+          9,
+          14,
+          23,
+          26
+        ],
+        [
+          10,
+          3,
+          1,
+          38,
+          24,
+          0,
+          9,
+          3
+        ],
+        [
+          0,
+          1,
+          6,
+          30,
+          0,
+          25,
+          6,
+          8
+        ],
+        [
+          3,
+          9,
+          4,
+          35,
+          4,
+          2,
+          198,
+          7
+        ],
+        [
+          10,
+          5,
+          3,
+          66,
+          2,
+          2,
+          17,
+          59
+        ]
+      ]
+    }
+  }
+}

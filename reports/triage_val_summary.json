@@ -1,0 +1,28 @@
+{
+  "priority_method": "heuristic_v1",
+  "note": "Priority score is a transparent rule-based heuristic, not a learned ground-truth label.",
+  "thresholds": {
+    "sentiment_review_threshold": 0.6,
+    "reason_review_threshold": 0.45
+  },
+  "val_rows": 2160,
+  "priority_tier_counts": {
+    "P4 - Low": 841,
+    "P2 - High": 741,
+    "P3 - Normal": 537,
+    "P1 - Urgent": 41
+  },
+  "needs_human_review_count": 961,
+  "needs_human_review_rate": 0.4449,
+  "owner_team_counts": {
+    "No Action / Monitor": 853,
+    "Customer Support": 561,
+    "Flight Operations": 264,
+    "Rebooking & Disruptions": 112,
+    "Baggage Claims": 111,
+    "General Triage": 108,
+    "In-Flight Quality": 67,
+    "Reservations & Billing": 42,
+    "Cabin Crew Relations": 42
+  }
+}

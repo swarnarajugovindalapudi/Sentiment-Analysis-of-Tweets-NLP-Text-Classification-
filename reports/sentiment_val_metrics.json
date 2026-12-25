@@ -1,0 +1,361 @@
+{
+  "random_state": 42,
+  "selection_metric": "val_macro_f1",
+  "selected_model": "lr_negation_bigrams_balanced",
+  "train_rows": 10081,
+  "val_rows": 2160,
+  "candidates": {
+    "baseline_unigram_stopwords": {
+      "val_accuracy": 0.7755,
+      "val_macro_f1": 0.6959,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8005115089514067,
+          "recall": 0.9192364170337739,
+          "f1-score": 0.8557758031442242,
+          "support": 1362.0
+        },
+        "neutral": {
+          "precision": 0.6463768115942029,
+          "recall": 0.487964989059081,
+          "f1-score": 0.5561097256857855,
+          "support": 457.0
+        },
+        "positive": {
+          "precision": 0.796812749003984,
+          "recall": 0.5865102639296188,
+          "f1-score": 0.6756756756756757,
+          "support": 341.0
+        },
+        "accuracy": 0.7754629629629629,
+        "macro avg": {
+          "precision": 0.7479003565165311,
+          "recall": 0.6645705566741579,
+          "f1-score": 0.6958537348352284,
+          "support": 2160.0
+        },
+        "weighted avg": {
+          "precision": 0.7673166784725579,
+          "recall": 0.7754629629629629,
+          "f1-score": 0.7639417564473346,
+          "support": 2160.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          1252,
+          86,
+          24
+        ],
+        [
+          207,
+          223,
+          27
+        ],
+        [
+          105,
+          36,
+          200
+        ]
+      ],
+      "probe_predictions": [
+        {
+          "text": "the flight was not good",
+          "prediction": "positive",
+          "probabilities": {
+            "negative": 0.372,
+            "neutral": 0.1766,
+            "positive": 0.4515
+          }
+        },
+        {
+          "text": "not happy at all",
+          "prediction": "positive",
+          "probabilities": {
+            "negative": 0.3248,
+            "neutral": 0.0732,
+            "positive": 0.602
+          }
+        },
+        {
+          "text": "What time does my flight leave?",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.669,
+            "neutral": 0.3084,
+            "positive": 0.0225
+          }
+        }
+      ]
+    },
+    "lr_negation_bigrams": {
+      "val_accuracy": 0.8074,
+      "val_macro_f1": 0.736,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8178934010152284,
+          "recall": 0.94640234948605,
+          "f1-score": 0.8774676650782846,
+          "support": 1362.0
+        },
+        "neutral": {
+          "precision": 0.7370030581039755,
+          "recall": 0.5273522975929978,
+          "f1-score": 0.6147959183673469,
+          "support": 457.0
+        },
+        "positive": {
+          "precision": 0.8326848249027238,
+          "recall": 0.6275659824046921,
+          "f1-score": 0.7157190635451505,
+          "support": 341.0
+        },
+        "accuracy": 0.8074074074074075,
+        "macro avg": {
+          "precision": 0.7958604280073093,
+          "recall": 0.7004402098279132,
+          "f1-score": 0.735994215663594,
+          "support": 2160.0
+        },
+        "weighted avg": {
+          "precision": 0.8031142291796698,
+          "recall": 0.8074074074074075,
+          "f1-score": 0.7963578218515729,
+          "support": 2160.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          1289,
+          57,
+          16
+        ],
+        [
+          189,
+          241,
+          27
+        ],
+        [
+          98,
+          29,
+          214
+        ]
+      ],
+      "probe_predictions": [
+        {
+          "text": "the flight was not good",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.8994,
+            "neutral": 0.0427,
+            "positive": 0.0579
+          }
+        },
+        {
+          "text": "not happy at all",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.8569,
+            "neutral": 0.032,
+            "positive": 0.1112
+          }
+        },
+        {
+          "text": "What time does my flight leave?",
+          "prediction": "neutral",
+          "probabilities": {
+            "negative": 0.2245,
+            "neutral": 0.7504,
+            "positive": 0.0251
+          }
+        }
+      ]
+    },
+    "lr_negation_bigrams_balanced": {
+      "val_accuracy": 0.806,
+      "val_macro_f1": 0.7562,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8951798010711554,
+          "recall": 0.8590308370044053,
+          "f1-score": 0.876732858748595,
+          "support": 1362.0
+        },
+        "neutral": {
+          "precision": 0.6443089430894309,
+          "recall": 0.6936542669584245,
+          "f1-score": 0.6680716543730242,
+          "support": 457.0
+        },
+        "positive": {
+          "precision": 0.703601108033241,
+          "recall": 0.7448680351906158,
+          "f1-score": 0.7236467236467237,
+          "support": 341.0
+        },
+        "accuracy": 0.8060185185185185,
+        "macro avg": {
+          "precision": 0.7476966173979425,
+          "recall": 0.765851046384482,
+          "f1-score": 0.7561504122561141,
+          "support": 2160.0
+        },
+        "weighted avg": {
+          "precision": 0.8118574323565364,
+          "recall": 0.8060185185185185,
+          "f1-score": 0.8084177927905515,
+          "support": 2160.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          1170,
+          138,
+          54
+        ],
+        [
+          87,
+          317,
+          53
+        ],
+        [
+          50,
+          37,
+          254
+        ]
+      ],
+      "probe_predictions": [
+        {
+          "text": "the flight was not good",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.7057,
+            "neutral": 0.1139,
+            "positive": 0.1804
+          }
+        },
+        {
+          "text": "not happy at all",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.6491,
+            "neutral": 0.0789,
+            "positive": 0.272
+          }
+        },
+        {
+          "text": "What time does my flight leave?",
+          "prediction": "neutral",
+          "probabilities": {
+            "negative": 0.1891,
+            "neutral": 0.7708,
+            "positive": 0.0401
+          }
+        }
+      ]
+    },
+    "calibrated_linear_svc": {
+      "val_accuracy": 0.8153,
+      "val_macro_f1": 0.7492,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8399209486166008,
+          "recall": 0.9361233480176211,
+          "f1-score": 0.8854166666666666,
+          "support": 1362.0
+        },
+        "neutral": {
+          "precision": 0.7252124645892352,
+          "recall": 0.5601750547045952,
+          "f1-score": 0.6320987654320988,
+          "support": 457.0
+        },
+        "positive": {
+          "precision": 0.7958477508650519,
+          "recall": 0.6744868035190615,
+          "f1-score": 0.7301587301587301,
+          "support": 341.0
+        },
+        "accuracy": 0.8152777777777778,
+        "macro avg": {
+          "precision": 0.7869937213569628,
+          "recall": 0.7235950687470926,
+          "f1-score": 0.7492247207524985,
+          "support": 2160.0
+        },
+        "weighted avg": {
+          "precision": 0.8086937552676265,
+          "recall": 0.8152777777777778,
+          "f1-score": 0.8073105383271278,
+          "support": 2160.0
+        }
+      },
+      "confusion_matrix_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          1275,
+          63,
+          24
+        ],
+        [
+          166,
+          256,
+          35
+        ],
+        [
+          77,
+          34,
+          230
+        ]
+      ],
+      "probe_predictions": [
+        {
+          "text": "the flight was not good",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.9219,
+            "neutral": 0.036,
+            "positive": 0.0421
+          }
+        },
+        {
+          "text": "not happy at all",
+          "prediction": "negative",
+          "probabilities": {
+            "negative": 0.8388,
+            "neutral": 0.0174,
+            "positive": 0.1437
+          }
+        },
+        {
+          "text": "What time does my flight leave?",
+          "prediction": "neutral",
+          "probabilities": {
+            "negative": 0.1354,
+            "neutral": 0.847,
+            "positive": 0.0176
+          }
+        }
+      ]
+    }
+  }
+}

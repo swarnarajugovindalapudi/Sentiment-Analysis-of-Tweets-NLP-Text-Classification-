@@ -1,0 +1,118 @@
+{
+  "random_state": 42,
+  "raw": {
+    "rows": 14640,
+    "columns": [
+      "tweet_id",
+      "airline_sentiment",
+      "airline_sentiment_confidence",
+      "negativereason",
+      "negativereason_confidence",
+      "airline",
+      "airline_sentiment_gold",
+      "name",
+      "negativereason_gold",
+      "retweet_count",
+      "text",
+      "tweet_coord",
+      "tweet_created",
+      "tweet_location",
+      "user_timezone"
+    ],
+    "date_min": "2015-02-16 23:36:05 -0800",
+    "date_max": "2015-02-24 11:53:37 -0800",
+    "sentiment_counts": {
+      "negative": 9178,
+      "neutral": 3099,
+      "positive": 2363
+    },
+    "airline_counts": {
+      "United": 3822,
+      "US Airways": 2913,
+      "American": 2759,
+      "Southwest": 2420,
+      "Delta": 2222,
+      "Virgin America": 504
+    },
+    "negative_reason_counts": {
+      "Customer Service Issue": 2910,
+      "Late Flight": 1665,
+      "Can't Tell": 1190,
+      "Cancelled Flight": 847,
+      "Lost Luggage": 724,
+      "Bad Flight": 580,
+      "Flight Booking Problems": 529,
+      "Flight Attendant Complaints": 481,
+      "longlines": 178,
+      "Damaged Luggage": 74
+    }
+  },
+  "privacy": {
+    "dropped_pii_columns": [
+      "name",
+      "tweet_coord",
+      "tweet_location",
+      "user_timezone"
+    ],
+    "kept_columns": [
+      "tweet_id",
+      "airline",
+      "airline_sentiment",
+      "airline_sentiment_confidence",
+      "negativereason",
+      "negativereason_confidence",
+      "retweet_count",
+      "text",
+      "tweet_created"
+    ]
+  },
+  "deduplication": {
+    "rows_in_duplicate_text_groups": 400,
+    "extra_duplicate_rows_raw": 213,
+    "conflicting_unique_texts": 25,
+    "conflicting_rows_dropped": 57,
+    "agreeing_duplicate_rows_dropped": 181,
+    "clean_rows_total": 14402
+  },
+  "splits": {
+    "train": {
+      "rows": 10081,
+      "sentiment_counts": {
+        "negative": 6355,
+        "neutral": 2132,
+        "positive": 1594
+      }
+    },
+    "val": {
+      "rows": 2160,
+      "sentiment_counts": {
+        "negative": 1362,
+        "neutral": 457,
+        "positive": 341
+      }
+    },
+    "test": {
+      "rows": 2161,
+      "sentiment_counts": {
+        "negative": 1362,
+        "neutral": 457,
+        "positive": 342
+      }
+    },
+    "overlap_train_val": 0,
+    "overlap_train_test": 0,
+    "overlap_val_test": 0
+  },
+  "train_negative_reason_counts": {
+    "Customer Service Issue": 2034,
+    "Late Flight": 1120,
+    "Can't Tell": 842,
+    "Cancelled Flight": 589,
+    "Lost Luggage": 523,
+    "Bad Flight": 399,
+    "Flight Booking Problems": 371,
+    "Flight Attendant Complaints": 306,
+    "longlines": 115,
+    "Damaged Luggage": 56
+  }
+}
